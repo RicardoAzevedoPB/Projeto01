@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Bible Online App",
+  "description": "A modern Bible exploration app featuring daily verses, categorized browsing, and intelligent search powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
